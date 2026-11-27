@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.next/
+backend/datasets/raw/
+backend/datasets/text/*.csv
+backend/datasets/image/*/
+backend/models/*/*
+!backend/models/*/.gitkeep
+backend/reports/*
+!backend/reports/.gitkeep
+.env*
+!.env.example
+!.env.local.example
